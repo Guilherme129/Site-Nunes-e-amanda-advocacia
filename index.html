@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nunes &amp; Amanda Advocacia</title>
+<meta name="description" content="Nunes & Amanda Advocacia e Consultoria Jurídica. Escritório full service com atendimento presencial e online, 24 horas. Telefone (61) 3618-5414.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE formal e elegante: escritório de advocacia, poucas cores, muito ar, detalhe fino
+   IDEA a placa do próprio logo: pórtico clássico em dourado sobre madeira escura
+   PICTURE colunata ilustrada em largura total sob o título, frontão com o monograma N & A
+   COLOUR nogueira #241510 nas faixas, dourado #c9a35b, branco/marfim no corpo, tinta marrom-escura
+   TYPE Cormorant Garamond para títulos + Manrope para texto; Cinzel só na gravação do frontão
+   LAYOUT laptop: título à esquerda, avaliação e contatos à direita, colunata embaixo; celular: título, colunata, botões */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#15100c);--alt:light-dark(#f7f2eb,#1c1410);--card:light-dark(#ffffff,#211812);--ink:light-dark(#24170f,#efe6d8);--mute:light-dark(#6b5a4c,#b8a892);--line:light-dark(#e7ddcf,#3a2c22);--gold:#c9a35b;--goldt:light-dark(#86601f,#dcbc7a);--wal:#241510;--wal2:#33201a;--cream:#f4ead9;--cmute:#cbb89f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+img,svg{max-width:100%}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.05;letter-spacing:-.01em;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,48px)}
+h3{font-size:24px;line-height:1.15}
+p{margin:0}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(48px,6vw,88px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.alt{background:var(--alt)}
+.dark{background:var(--wal);color:var(--cream)}
+.lead{font-size:17px;color:var(--mute);max-width:62ch}
+.dark .lead{color:var(--cmute)}
+.head{display:grid;gap:14px;margin-bottom:clamp(28px,4vw,48px);max-width:760px}
+.rule{width:64px;height:1px;background:var(--gold)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;border:1px solid var(--gold);transition:background .2s,color .2s,transform .2s;white-space:nowrap}
+.btn svg{width:18px;height:18px;flex:none}
+.btn.solid{background:var(--gold);color:#1d120c}
+.btn.solid:hover{background:#d9b674}
+.btn.ghost{color:var(--cream)}
+.btn.ghost:hover{background:rgba(201,163,91,.14)}
+.btn.line{color:var(--goldt);border-color:var(--line);background:var(--card)}
+.btn.line:hover{border-color:var(--gold)}
+.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+/* navegação */
+.nav{position:sticky;top:0;z-index:20;background:rgba(36,21,16,.96);backdrop-filter:blur(8px);color:var(--cream);border-bottom:1px solid rgba(201,163,91,.25)}
+.nav .wrap{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);max-width:calc(1240px + 10vw)}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;flex:none}
+.brand svg{width:44px;height:44px}
+.brand b{font-family:"Cormorant Garamond",Georgia,serif;font-size:21px;font-weight:600;line-height:1}
+.brand small{display:block;font-size:12px;color:var(--cmute);margin-top:3px}
+.links{display:flex;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.links a{flex:none;text-decoration:none;font-size:14px;padding:10px 12px;border-radius:8px;color:var(--cmute)}
+.links a:hover{color:var(--cream);background:rgba(255,255,255,.06)}
+.nav .btn{min-height:42px;padding:0 16px;font-size:14px}
+/* topo */
+.hero{background:radial-gradient(120% 80% at 50% 100%,#4a2c1c 0,var(--wal) 60%);color:var(--cream);padding-top:clamp(36px,5vw,72px)}
+.hero .top{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);grid-template-areas:"t f" "s s";column-gap:clamp(24px,4vw,64px);align-items:end;padding-inline:max(5vw,16px)}
+.htext{grid-area:t}.facts{grid-area:f}
+.hero h1{font-size:clamp(46px,7vw,84px);font-weight:600;letter-spacing:-.02em}
+.hero h1 span{display:block;font-size:.42em;font-weight:500;color:var(--gold);letter-spacing:0;margin-top:12px}
+.hero p.lead{margin-top:20px;color:var(--cmute)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.facts{display:grid;gap:0;border:1px solid rgba(201,163,91,.35);border-radius:18px;background:rgba(0,0,0,.18)}
+.fact{display:flex;align-items:center;gap:16px;padding:18px 22px}
+.fact+.fact{border-top:1px solid rgba(201,163,91,.2)}
+.fact svg{width:26px;height:26px;flex:none;color:var(--gold)}
+.fact b{display:block;font-size:16px}
+.fact span{font-size:14px;color:var(--cmute)}
+.score{font-family:"Cormorant Garamond",Georgia,serif;font-size:44px;line-height:1;color:var(--gold);flex:none}
+.stars{color:var(--gold);letter-spacing:2px;font-size:15px}
+.scene{grid-area:s;display:block;width:100vw;max-width:none;margin-left:calc(50% - 50vw);height:clamp(230px,30vw,380px);margin-top:clamp(20px,3vw,40px)}
+@media(prefers-reduced-motion:no-preference){.scene .rise{animation:rise 1.2s cubic-bezier(.2,.7,.2,1) both}@keyframes rise{from{opacity:0;transform:translateY(24px)}}}
+/* alerta */
+.alert{background:var(--wal2);color:var(--cream);border-top:1px solid rgba(201,163,91,.3);padding:18px max(5vw,16px)}
+.alert .wrap{display:flex;gap:16px;align-items:center}
+.alert svg{width:30px;height:30px;flex:none;color:var(--gold)}
+.alert p{font-size:15px;color:var(--cmute)}
+.alert strong{color:var(--cream)}
+/* sobre */
+.about{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:start}
+.about .text{display:grid;gap:18px}
+.about .text p{font-size:17px;color:var(--mute)}
+.quote{font-family:"Cormorant Garamond",Georgia,serif;font-size:26px;line-height:1.25;color:var(--goldt);border-left:1px solid var(--gold);padding-left:20px;margin-top:8px}
+.values{display:grid;gap:14px}
+.value{display:grid;grid-template-columns:52px minmax(0,1fr);gap:16px;padding:22px;border:1px solid var(--line);border-radius:16px;background:var(--card)}
+.ico{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:color-mix(in srgb,var(--gold) 16%,transparent);color:var(--goldt)}
+.ico svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.value h3{font-size:22px}
+.value p{font-size:15px;color:var(--mute);margin-top:4px}
+/* áreas */
+.areas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.area{padding:28px;border:1px solid var(--line);border-radius:18px;background:var(--card);display:grid;gap:14px;align-content:start;transition:border-color .2s,transform .2s}
+.area:hover{border-color:var(--gold);transform:translateY(-2px)}
+.area p{color:var(--mute);font-size:15px}
+.note{margin-top:28px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding:22px 26px;border-radius:18px;background:var(--wal);color:var(--cream)}
+.note p{font-size:16px;color:var(--cmute)}
+.note strong{color:var(--cream);font-weight:600}
+/* atendimento */
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,40px);position:relative}
+.step{display:grid;gap:12px}
+.step .ico{background:rgba(201,163,91,.15);color:var(--gold)}
+.step p{color:var(--cmute);font-size:15px}
+.perks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:clamp(32px,4vw,52px);padding-top:clamp(28px,3vw,40px);border-top:1px solid rgba(201,163,91,.25)}
+.perk{display:flex;gap:14px;align-items:center;font-size:15px;color:var(--cream)}
+.perk svg{width:22px;height:22px;flex:none;fill:none;stroke:var(--gold);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.perk span{color:var(--cmute)}
+/* avaliações */
+.reviews{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr);gap:clamp(24px,4vw,56px);align-items:stretch}
+.rating{padding:30px;border-radius:20px;background:var(--wal);color:var(--cream);display:grid;gap:18px;align-content:start}
+.rating .big{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(64px,8vw,88px);line-height:.9;color:var(--gold)}
+.rating .stars{font-size:20px}
+.dist{display:grid;gap:8px}
+.row{display:grid;grid-template-columns:2.4em minmax(0,1fr) 1.4em;gap:10px;align-items:center;font-size:14px;color:var(--cmute)}
+.bar{height:8px;border-radius:8px;background:rgba(255,255,255,.1);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--gold);border-radius:8px}
+.row b{text-align:right;font-weight:500}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.rev{padding:28px;border:1px solid var(--line);border-radius:20px;background:var(--card);display:grid;gap:16px;align-content:space-between}
+.rev blockquote{margin:0;font-family:"Cormorant Garamond",Georgia,serif;font-size:24px;line-height:1.3}
+.who{display:flex;align-items:center;gap:12px}
+.av{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--wal);color:var(--gold);font-weight:700;flex:none}
+.who b{display:block;font-size:15px}
+.who span{font-size:13px;color:var(--mute)}
+.more{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between;font-size:15px;color:var(--mute);padding:18px 4px 0}
+/* unidades */
+.units{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.unit{border:1px solid var(--line);border-radius:20px;background:var(--card);overflow:hidden;display:grid;grid-template-rows:auto 1fr}
+.unit svg.map{display:block;width:100%;height:150px}
+.unit .body{padding:26px;display:grid;gap:14px;align-content:start}
+.unit address{font-style:normal;color:var(--mute);font-size:16px}
+.unit ul{list-style:none;margin:0;padding:0;display:grid;gap:6px;font-size:14px;color:var(--mute)}
+.unit li{display:flex;gap:10px;align-items:flex-start}
+.unit li svg{width:18px;height:18px;flex:none;margin-top:2px;fill:none;stroke:var(--goldt);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.unit .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+/* contato */
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px);align-items:start}
+.list{display:grid;gap:4px;margin-top:28px}
+.item{display:grid;grid-template-columns:48px minmax(0,1fr);gap:16px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.item .ico{width:48px;height:48px}
+.item small{display:block;font-size:13px;color:var(--mute)}
+.item b{font-size:17px;font-weight:600;overflow-wrap:anywhere}
+a.item:hover b{color:var(--goldt)}
+form{padding:clamp(24px,3vw,36px);border-radius:22px;background:var(--card);border:1px solid var(--line);display:grid;gap:16px}
+label{font-size:14px;font-weight:600;display:grid;gap:6px}
+input,select,textarea{font:16px/1.4 Manrope,system-ui,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 14px;min-height:48px;width:100%}
+textarea{min-height:120px;resize:vertical}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+form .btn{width:100%}
+form small{font-size:13px;color:var(--mute)}
+/* rodapé */
+footer{background:#1a0f0b;color:var(--cmute);padding:48px max(5vw,16px) 28px}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(2,minmax(0,1fr));gap:32px}
+footer h4{margin:0 0 12px;color:var(--cream);font-size:15px}
+footer p,footer a{font-size:14px;text-decoration:none;display:block;line-height:1.9}
+footer a:hover{color:var(--gold)}
+footer .base{grid-column:1/-1;border-top:1px solid rgba(201,163,91,.2);padding-top:20px;font-size:13px;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+.wa{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:#25d366;color:#fff;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.wa svg{width:30px;height:30px}
+@media(max-width:960px){.nav .wrap{flex-wrap:wrap;row-gap:4px}.links{order:3;width:100%;margin-left:-12px}.hero .top{grid-template-columns:minmax(0,1fr);grid-template-areas:"t" "s" "f";row-gap:0}.facts{grid-template-columns:repeat(3,minmax(0,1fr));margin-bottom:clamp(28px,5vw,48px)}.fact+.fact{border-top:0;border-left:1px solid rgba(201,163,91,.2)}.scene{margin-bottom:24px}.nav .wrap>.btn{margin-left:auto}.areas{grid-template-columns:repeat(2,minmax(0,1fr))}.reviews,.about,.contact{grid-template-columns:minmax(0,1fr)}.perks{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:720px){.nav .btn span{display:none}.nav .btn{width:44px;padding:0}.steps,.units,.cards{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.areas,.two{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:minmax(0,1fr)}.fact+.fact{border-left:0;border-top:1px solid rgba(201,163,91,.2)}.fact{padding:14px 18px}.cta .btn{flex:1 1 100%}.alert .wrap{align-items:flex-start}footer .wrap{grid-template-columns:minmax(0,1fr)}.brand small{display:none}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="gw" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5a3622"/><stop offset="1" stop-color="#2a170f"/></linearGradient>
+    <linearGradient id="gg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ecd393"/><stop offset="1" stop-color="#a77f3b"/></linearGradient>
+    <symbol id="emblem" viewBox="0 0 64 64">
+      <circle cx="32" cy="32" r="31" fill="url(#gg)"/>
+      <circle cx="32" cy="32" r="27.5" fill="url(#gw)"/>
+      <circle cx="32" cy="32" r="25" fill="none" stroke="#c9a35b" stroke-width=".8" opacity=".6"/>
+      <path d="M16 25 32 16l16 9z" fill="#e2c37f"/>
+      <rect x="17" y="25.5" width="30" height="2.6" fill="#e2c37f"/>
+      <g fill="#d8b76f"><rect x="19.5" y="29.5" width="4" height="14"/><rect x="26.5" y="29.5" width="4" height="14"/><rect x="33.5" y="29.5" width="4" height="14"/><rect x="40.5" y="29.5" width="4" height="14"/></g>
+      <rect x="16" y="44.5" width="32" height="2.4" fill="#e2c37f"/>
+      <rect x="14" y="47.6" width="36" height="2.4" fill="#c9a35b"/>
+    </symbol>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a9.9 9.9 0 0 0-8.5 15l-1.4 5 5.2-1.4A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3Z"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 6 6L15 14l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></symbol>
+  </defs>
+</svg>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#inicio" aria-label="Nunes & Amanda, início">
+      <svg aria-hidden="true"><use href="#emblem"/></svg>
+      <div><b>Nunes &amp; Amanda</b><small>Advocacia e Consultoria Jurídica</small></div>
+    </a>
+    <nav class="links" aria-label="Seções">
+      <a href="#sobre">O escritório</a>
+      <a href="#areas">Áreas de atuação</a>
+      <a href="#atendimento">Atendimento</a>
+      <a href="#avaliacoes">Avaliações</a>
+      <a href="#unidades">Onde estamos</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a class="btn solid wa-link" href="https://wa.me/556136185414" target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg aria-hidden="true"><use href="#i-wa"/></svg><span>Falar no WhatsApp</span></a>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+  <div class="wrap top">
+    <div class="htext">
+      <h1>Nunes &amp; Amanda <span>Advocacia e Consultoria Jurídica</span></h1>
+      <p class="lead">Escritório full service, com advogados especializados em diversos ramos do Direito para atender você e sua família com confiança e credibilidade. Atendimento presencial e online.</p>
+      <div class="cta">
+        <a class="btn solid wa-link" href="https://wa.me/556136185414" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Agendar pelo WhatsApp</a>
+        <a class="btn ghost" href="tel:+556136185414"><svg aria-hidden="true"><use href="#i-phone"/></svg>(61) 3618-5414</a>
+      </div>
+    </div>
+    <div class="facts">
+      <div class="fact"><div class="score">5,0</div><div><div class="stars" aria-label="5 de 5 estrelas">★★★★★</div><span>Nota no Google, com 5 avaliações</span></div></div>
+      <div class="fact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><b>Atendimento 24 horas</b><span>Todos os dias da semana</span></div></div>
+      <div class="fact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8M12 17v4"/></svg><div><b>Presencial e online</b><span>Águas Lindas de Goiás e Aparecida de Goiânia</span></div></div>
+    </div>
+
+  <svg class="scene" viewBox="0 0 2000 420" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Ilustração de um pórtico clássico com colunas e o monograma N e A">
+    <defs>
+      <radialGradient id="glow" cx="50%" cy="62%" r="55%"><stop offset="0" stop-color="#e7c47c" stop-opacity=".42"/><stop offset=".55" stop-color="#c9a35b" stop-opacity=".1"/><stop offset="1" stop-color="#c9a35b" stop-opacity="0"/></radialGradient>
+      <linearGradient id="shaft" x1="0" x2="1"><stop offset="0" stop-color="#f3dca4"/><stop offset=".45" stop-color="#d1ab63"/><stop offset="1" stop-color="#7d5a2a"/></linearGradient>
+      <linearGradient id="stone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9cf8f"/><stop offset="1" stop-color="#b38a45"/></linearGradient>
+      <linearGradient id="tymp" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a2c1c"/><stop offset="1" stop-color="#2c1910"/></linearGradient>
+      <symbol id="col" viewBox="0 0 60 250" overflow="visible">
+        <rect x="-6" y="0" width="72" height="10" fill="url(#stone)"/>
+        <rect x="-2" y="10" width="64" height="8" fill="#c9a35b"/>
+        <path d="M2 18h56l-4 8H6z" fill="#a98242"/>
+        <rect x="8" y="26" width="44" height="202" fill="url(#shaft)"/>
+        <g stroke="#6b4a20" stroke-opacity=".28" stroke-width="2"><path d="M17 30v194M26 30v194M35 30v194M44 30v194"/></g>
+        <rect x="8" y="26" width="5" height="202" fill="#fff3d0" opacity=".35"/>
+        <path d="M4 228h52l4 8H0z" fill="#b38a45"/>
+        <rect x="-4" y="236" width="68" height="14" fill="url(#stone)"/>
+      </symbol>
+    </defs>
+    <rect width="2000" height="420" fill="url(#glow)"/>
+    <g opacity=".32">
+      <rect x="0" y="146" width="2000" height="16" fill="#c9a35b"/>
+      <g id="wing"></g>
+    </g>
+    <g class="rise"><g transform="translate(400 0)">
+      <path d="M300 112 600 26l300 86z" fill="url(#stone)"/>
+      <path d="M342 104 600 40l258 64z" fill="url(#tymp)"/>
+      <text x="600" y="92" text-anchor="middle" font-family="Cinzel,Georgia,serif" font-size="30" fill="#e2c37f">N &amp; A</text>
+      <rect x="290" y="112" width="620" height="12" fill="#e9cf8f"/>
+      <rect x="306" y="124" width="588" height="26" fill="#b38a45"/>
+      <rect x="306" y="124" width="588" height="4" fill="#f3dca4" opacity=".6"/>
+      <rect x="296" y="150" width="608" height="8" fill="#d1ab63"/>
+      <g id="cols"></g>
+    </g></g>
+    <rect x="670" y="372" width="660" height="14" fill="#c9a35b"/>
+    <rect x="640" y="386" width="720" height="14" fill="#a98242"/>
+    <rect x="0" y="400" width="2000" height="20" fill="#1a0f0b"/>
+    <rect x="0" y="400" width="2000" height="1.5" fill="#c9a35b" opacity=".5"/>
+  </svg>
+  </div>
+</section>
+
+<div class="alert" role="note">
+  <div class="wrap">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.4 8 8 9 4.6-1 8-4 8-9V6z"/><path d="M12 8v5M12 16.5v.5"/></svg>
+    <p><strong>Cuidado com o golpe do falso advogado.</strong> Nosso único contato oficial é o telefone (61) 3618-5414. Advogado de verdade não pede PIX para liberar valores judiciais: na dúvida, não pague e confirme primeiro com o escritório.</p>
+  </div>
+</div>
+
+<section class="band" id="sobre">
+  <div class="wrap about">
+    <div class="text">
+      <div class="rule"></div>
+      <h2>Cada cliente é único, e cada caso recebe a atenção que merece</h2>
+      <p>O Nunes &amp; Amanda é uma advocacia full service. Reunimos advogados especializados em diferentes áreas do Direito para cuidar das suas questões jurídicas do começo ao fim, sem que você precise procurar vários escritórios.</p>
+      <p>À frente do escritório, a Dra. Amanda e o Dr. Nunes conduzem cada atendimento com exclusividade, escuta atenta e linguagem clara. Amamos o que fazemos e fazemos o que amamos.</p>
+      <p class="quote">Justiça, ética e compromisso com o Direito.</p>
+    </div>
+    <div class="values">
+      <div class="value"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3v18M5 7h14M7 7l-3 7a3 3 0 0 0 6 0zM17 7l-3 7a3 3 0 0 0 6 0zM8 21h8"/></svg></div><div><h3>Confiança</h3><p>Orientação honesta sobre caminhos, riscos e prazos, para você decidir com segurança.</p></div></div>
+      <div class="value"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.4 8 8 9 4.6-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></div><div><h3>Credibilidade</h3><p>Atuação técnica e ética, com presença em eventos e iniciativas da OAB Goiás.</p></div></div>
+      <div class="value"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></div><div><h3>Exclusividade</h3><p>Seu caso é tratado de forma individual, com acompanhamento próximo em cada etapa.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="areas">
+  <div class="wrap">
+    <div class="head">
+      <div class="rule"></div>
+      <h2>Áreas de atuação</h2>
+      <p class="lead">Atuação consultiva, para prevenir problemas, e contenciosa, para defender seus direitos na Justiça.</p>
+    </div>
+    <div class="areas">
+      <article class="area"><div class="ico"><svg viewBox="0 0 24 24"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h5M10 16h5"/></svg></div><h3>Direito Civil e Contratos</h3><p>Elaboração e revisão de contratos, indenizações, cobranças e responsabilidade civil.</p></article>
+      <article class="area"><div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M3 10h18M7 15h4"/></svg></div><h3>Consumidor e Bancário</h3><p>Golpes por PIX, fraudes bancárias, cobranças indevidas e abusos nas relações de consumo.</p></article>
+      <article class="area"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/><path d="M8 11h2l1-2 2 4 1-2h2"/></svg></div><h3>Direito à Saúde</h3><p>Negativas de tratamento, exames e procedimentos por planos de saúde, e orientação sobre afastamentos.</p></article>
+      <article class="area"><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 11l8-6 8 6v9H4z"/><path d="M10 20v-5h4v5"/></svg></div><h3>Família e Sucessões</h3><p>Divórcio, pensão alimentícia, guarda, inventário e partilha, conduzidos com discrição.</p></article>
+      <article class="area"><div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5h6v2M3 12h18"/></svg></div><h3>Trabalhista e Previdenciário</h3><p>Direitos do trabalhador, afastamentos por doença, auxílios e aposentadorias.</p></article>
+      <article class="area"><div class="ico"><svg viewBox="0 0 24 24"><path d="m14 4 6 6M11 7l6 6M12.5 5.5l-4 4M17.5 10.5l-4 4M10.5 11.5 4 18l2 2 6.5-6.5M13 21h8"/></svg></div><h3>Direito Criminal</h3><p>Defesa técnica em inquéritos e processos criminais, inclusive no Tribunal do Júri.</p></article>
+    </div>
+    <div class="note">
+      <p><strong>Atuamos em diversos ramos do Direito.</strong> Se o seu assunto não aparece aqui, fale com a gente e indicaremos o melhor caminho.</p>
+      <a class="btn solid wa-link" href="https://wa.me/556136185414" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Explicar meu caso</a>
+    </div>
+  </div>
+</section>
+
+<section class="band dark" id="atendimento">
+  <div class="wrap">
+    <div class="head">
+      <div class="rule"></div>
+      <h2>Como funciona o atendimento</h2>
+      <p class="lead">Simples e direto, do primeiro contato ao acompanhamento do seu caso, no escritório ou por videochamada.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg></div><h3>Primeiro contato</h3><p>Chame no WhatsApp ou ligue para (61) 3618-5414. Diga seu nome e o assunto, e retornamos para agendar.</p></div>
+      <div class="step"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5"/></svg></div><h3>Análise do caso</h3><p>Em reunião presencial ou online, entendemos sua situação, avaliamos documentos e explicamos as opções.</p></div>
+      <div class="step"><div class="ico"><svg viewBox="0 0 24 24"><path d="M5 12l4 4 10-10"/><path d="M4 20h16"/></svg></div><h3>Acompanhamento</h3><p>Com a estratégia definida, cuidamos de cada etapa e mantemos você informado sobre o andamento.</p></div>
+    </div>
+    <div class="perks">
+      <div class="perk"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div>Atendimento 24 horas<br><span>Inclusive fins de semana</span></div></div>
+      <div class="perk"><svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="2"/><path d="M12 8v6h5l2 5M12 11h4"/><path d="M9 11a5 5 0 1 0 6 7"/></svg><div>Estrutura acessível<br><span>Entrada, banheiro e estacionamento</span></div></div>
+      <div class="perk"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><div>Ambiente acolhedor<br><span>Empresa que acolhe a comunidade LGBTQ+</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="avaliacoes">
+  <div class="wrap">
+    <div class="head">
+      <div class="rule"></div>
+      <h2>O que dizem no Google</h2>
+    </div>
+    <div class="reviews">
+      <div class="rating">
+        <div class="big">5,0</div>
+        <div class="stars" aria-label="5 de 5 estrelas">★★★★★</div>
+        <p>Média de 5 avaliações publicadas no Google Maps.</p>
+        <div class="dist" id="dist"></div>
+      </div>
+      <div class="cards">
+        <figure class="rev" style="margin:0">
+          <blockquote>“Eu super recomendo, Dtra Amanda e Dr Nunes são muito competente, o local é de fácil acesso e o atendimento é impecável.”</blockquote>
+          <figcaption class="who"><div class="av" aria-hidden="true">M</div><div><b>Maria Francisca</b><span>★★★★★ · avaliação no Google</span></div></figcaption>
+        </figure>
+        <figure class="rev" style="margin:0">
+          <blockquote>“Ambiente maravilhoso, todos super atenciosos, e de fácil localização.”</blockquote>
+          <figcaption class="who"><div class="av" aria-hidden="true">A</div><div><b>Amanda Fernandes</b><span>★★★★★ · avaliação no Google</span></div></figcaption>
+        </figure>
+        <div class="more">
+          <span>Também deram 5 estrelas: Mateus, Sinaide Paes e Thalison Teixeira.</span>
+          <a class="btn line" href="https://maps.google.com/?cid=18325436956740549774" target="_blank" rel="noopener">Ver no Google Maps</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="unidades">
+  <div class="wrap">
+    <div class="head">
+      <div class="rule"></div>
+      <h2>Onde estamos</h2>
+      <p class="lead">Atendimento presencial em duas cidades e online para quem não pode vir até o escritório.</p>
+    </div>
+    <div class="units">
+      <article class="unit">
+        <svg class="map" viewBox="0 0 600 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="600" height="150" fill="#2c1a12"/><g stroke="#c9a35b" stroke-opacity=".22" stroke-width="10" fill="none"><path d="M-10 92 610 70"/><path d="M180 -10 230 160"/><path d="M420 -10 380 160"/></g><g stroke="#c9a35b" stroke-opacity=".12" stroke-width="4" fill="none"><path d="M-10 30 610 18M-10 132 610 122M90 -10 120 160M520 -10 500 160"/></g><circle cx="300" cy="80" r="34" fill="#c9a35b" opacity=".16"/><path d="M300 48a20 20 0 0 1 20 20c0 15-20 34-20 34s-20-19-20-34a20 20 0 0 1 20-20z" fill="#c9a35b"/><circle cx="300" cy="68" r="7" fill="#2c1a12"/></svg>
+        <div class="body">
+          <h3>Aparecida de Goiânia</h3>
+          <address>Av. Nossa Senhora Auxiliadora, Quadra 19, Lote 03<br>Setor Central, Aparecida de Goiânia - GO<br>CEP 74980-080</address>
+          <ul>
+            <li><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Atendimento 24 horas, todos os dias</li>
+            <li><svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="2"/><path d="M12 8v6h5l2 5M12 11h4"/><path d="M9 11a5 5 0 1 0 6 7"/></svg>Entrada, banheiro e estacionamento acessíveis para cadeira de rodas</li>
+            <li><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M4 12h16M12 4v16"/></svg>Plus Code 5QH3+2F</li>
+          </ul>
+          <div class="acts">
+            <a class="btn solid" href="https://www.google.com/maps/dir/?api=1&amp;destination=-16.8224308,-49.2462638" target="_blank" rel="noopener">Como chegar</a>
+            <a class="btn line" href="https://maps.google.com/?cid=18325436956740549774" target="_blank" rel="noopener">Abrir no Google Maps</a>
+          </div>
+        </div>
+      </article>
+      <article class="unit">
+        <svg class="map" viewBox="0 0 600 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="600" height="150" fill="#2c1a12"/><g stroke="#c9a35b" stroke-opacity=".22" stroke-width="10" fill="none"><path d="M-10 60 610 96"/><path d="M260 -10 300 160"/><path d="M470 -10 520 160"/></g><g stroke="#c9a35b" stroke-opacity=".12" stroke-width="4" fill="none"><path d="M-10 128 610 140M-10 14 610 34M70 -10 60 160M380 -10 400 160"/></g><circle cx="300" cy="80" r="34" fill="#c9a35b" opacity=".16"/><path d="M300 48a20 20 0 0 1 20 20c0 15-20 34-20 34s-20-19-20-34a20 20 0 0 1 20-20z" fill="#c9a35b"/><circle cx="300" cy="68" r="7" fill="#2c1a12"/></svg>
+        <div class="body">
+          <h3>Águas Lindas de Goiás</h3>
+          <address>Av. JK, Quadra 37, Lote 03, Salas 101 a 104<br>Jardim Brasília, Águas Lindas de Goiás - GO<br>Acima dos Correios</address>
+          <ul>
+            <li><svg viewBox="0 0 24 24"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 6 6L15 14l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>(61) 3618-5414</li>
+            <li><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8M12 17v4"/></svg>Atendimento presencial e online</li>
+          </ul>
+          <div class="acts">
+            <a class="btn solid" href="https://www.google.com/maps/search/?api=1&amp;query=Av.%20JK%2C%20Qd.%2037%2C%20Lt.%2003%2C%20Jardim%20Bras%C3%ADlia%2C%20%C3%81guas%20Lindas%20de%20Goi%C3%A1s%20-%20GO" target="_blank" rel="noopener">Como chegar</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="contato">
+  <div class="wrap contact">
+    <div>
+      <div class="head" style="margin-bottom:0">
+        <div class="rule"></div>
+        <h2>Fale com o escritório</h2>
+        <p class="lead">Conte brevemente o que aconteceu. Respondemos pelo canal oficial e agendamos seu atendimento.</p>
+      </div>
+      <div class="list">
+        <a class="item wa-link" href="https://wa.me/556136185414" target="_blank" rel="noopener"><div class="ico"><svg aria-hidden="true" style="fill:currentColor;stroke:none"><use href="#i-wa"/></svg></div><div><small>WhatsApp</small><b>(61) 3618-5414</b></div></a>
+        <a class="item" href="tel:+556136185414"><div class="ico"><svg aria-hidden="true"><use href="#i-phone"/></svg></div><div><small>Telefone fixo, nosso contato oficial</small><b>(61) 3618-5414</b></div></a>
+        <a class="item" href="mailto:nuneseamanda.adv@gmail.com"><div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></div><div><small>E-mail</small><b>nuneseamanda.adv@gmail.com</b></div></a>
+        <a class="item" href="https://www.instagram.com/nuneseamanda.adv/" target="_blank" rel="noopener"><div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg></div><div><small>Instagram</small><b>@nuneseamanda.adv</b></div></a>
+        <div class="item"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><div><small>Horário</small><b>Atendimento 24 horas, todos os dias</b></div></div>
+      </div>
+    </div>
+    <form id="form" novalidate>
+      <h3>Envie sua mensagem pelo WhatsApp</h3>
+      <div class="two">
+        <label for="f-nome">Nome<input id="f-nome" name="nome" autocomplete="name" placeholder="Como podemos te chamar?"></label>
+        <label for="f-cidade">Cidade<input id="f-cidade" name="cidade" autocomplete="address-level2" placeholder="Onde você mora?"></label>
+      </div>
+      <label for="f-area">Assunto
+        <select id="f-area" name="area">
+          <option>Direito Civil e Contratos</option>
+          <option>Consumidor e Bancário</option>
+          <option>Direito à Saúde</option>
+          <option>Família e Sucessões</option>
+          <option>Trabalhista e Previdenciário</option>
+          <option>Direito Criminal</option>
+          <option>Outro assunto</option>
+        </select>
+      </label>
+      <label for="f-msg">Mensagem<textarea id="f-msg" name="mensagem" placeholder="Descreva sua situação em poucas linhas"></textarea></label>
+      <a class="btn solid" id="f-send" href="https://wa.me/556136185414" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Enviar pelo WhatsApp</a>
+      <small>A mensagem abre no seu WhatsApp, pronta para enviar ao número oficial do escritório.</small>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="brand" href="#inicio" style="color:var(--cream)"><svg aria-hidden="true"><use href="#emblem"/></svg><div><b>Nunes &amp; Amanda</b><small>Advocacia e Consultoria Jurídica</small></div></a>
+      <p style="margin-top:14px;max-width:38ch">Justiça, ética e compromisso com o Direito. Atendimento presencial e online.</p>
+    </div>
+    <div>
+      <h4>Navegação</h4>
+      <a href="#sobre">O escritório</a><a href="#areas">Áreas de atuação</a><a href="#avaliacoes">Avaliações</a><a href="#unidades">Onde estamos</a>
+    </div>
+    <div>
+      <h4>Contato</h4>
+      <a href="tel:+556136185414">(61) 3618-5414</a>
+      <a href="mailto:nuneseamanda.adv@gmail.com">nuneseamanda.adv@gmail.com</a>
+      <a href="https://www.instagram.com/nuneseamanda.adv/" target="_blank" rel="noopener">@nuneseamanda.adv</a>
+    </div>
+    <div class="base"><span>© <span id="ano">2026</span> Nunes &amp; Amanda Advocacia e Consultoria Jurídica</span><span>Conteúdo de caráter informativo.</span></div>
+  </div>
+</footer>
+
+<a class="wa wa-link" href="https://wa.me/556136185414" target="_blank" rel="noopener" aria-label="Conversar no WhatsApp"><svg aria-hidden="true"><use href="#i-wa"/></svg></a>
+
+<script>
+{
+  const NUM = '556136185414';
+  const ns = 'http://www.w3.org/2000/svg';
+  const mk = (x, y, s) => { const u = document.createElementNS(ns, 'use'); u.setAttribute('href', '#col'); u.setAttribute('x', x); u.setAttribute('y', y); u.setAttribute('width', 60 * s); u.setAttribute('height', 250 * s); return u; };
+  const cols = document.getElementById('cols');
+  [319, 421, 523, 625, 727, 829].forEach(x => cols.appendChild(mk(x, 158, 0.86)));
+  const wing = document.getElementById('wing');
+  for (let x = 640 - 50.4; x > -60; x -= 86) { wing.appendChild(mk(x, 162, 0.84)); wing.appendChild(mk(2000 - x - 50.4, 162, 0.84)); }
+
+  const dist = [[5, 5], [4, 0], [3, 0], [2, 0], [1, 0]];
+  const total = dist.reduce((a, d) => a + d[1], 0);
+  document.getElementById('dist').innerHTML = dist.map(([s, n]) => `<div class="row"><span>${s} ★</span><div class="bar"><i style="width:${total ? n / total * 100 : 0}%"></i></div><b>${n}</b></div>`).join('');
+
+  const hello = 'Olá! Vim pelo site do escritório Nunes & Amanda e gostaria de atendimento.';
+  document.querySelectorAll('a.wa-link').forEach(a => a.href = `https://wa.me/${NUM}?text=${encodeURIComponent(hello)}`);
+
+  const f = document.getElementById('form');
+  const send = document.getElementById('f-send');
+  const build = () => {
+    const v = id => document.getElementById(id).value.trim();
+    const lines = ['Olá! Vim pelo site do escritório Nunes & Amanda.'];
+    if (v('f-nome')) lines.push(`Meu nome é ${v('f-nome')}.`);
+    if (v('f-cidade')) lines.push(`Cidade: ${v('f-cidade')}.`);
+    lines.push(`Assunto: ${v('f-area')}.`);
+    if (v('f-msg')) lines.push(v('f-msg'));
+    send.href = `https://wa.me/${NUM}?text=${encodeURIComponent(lines.join('\n'))}`;
+  };
+  f.addEventListener('input', build);
+  f.addEventListener('change', build);
+  f.addEventListener('submit', e => { e.preventDefault(); build(); });
+  build();
+  document.getElementById('ano').textContent = new Date().getFullYear();
+}
+</script>
+</body>
+</html>
